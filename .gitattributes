@@ -1,0 +1,3 @@
+# Synergy/DE repository schemas use .scm; prevent GitHub Linguist from
+# misidentifying this Synergy DBL repository as Scheme.
+*.scm linguist-detectable=false

@@ -69,3 +69,7 @@ In PowerShell, set them with `$env:EXEDIR = "$PWD\Debug\x64\"` and
 | `data\parts.txt` | seed data, pipe-delimited: `partno\|description\|qty\|reorder\|price` |
 | `Common.props` | environment for Visual Studio: `EXEDIR` (build output) and `DAT` (data folder) |
 | `demo\` | the conference demo: the AI instructions file and the prompt (see `demo\README.md`) |
+
+## License
+
+Released under the [MIT License](LICENSE).
